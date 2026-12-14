@@ -1,0 +1,17 @@
+.build/
+.swiftpm/
+dist/
+.DS_Store
+xcuserdata/
+*.key
+*.p12
+*.pfx
+*.pem
+*.mobileprovision
+*.keychain*
+.env
+.env.*
+*.log
+*.app/
+*.zip
+*.bundle
