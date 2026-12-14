@@ -1,14 +1,26 @@
 <img src="Resources/AppIcon.svg" width="76" alt="拾色滴管图标">
 
-# 拾色 Shise · Mac 中文取色器
+# 拾色 Shise｜为色盲、色弱人群设计的 Mac 办公颜色识别辅助工具
 
-**鼠标指到哪里，就能知道那里是什么颜色。** 拾色在 Mac 菜单栏里用中文说出颜色，帮助色弱、色盲用户和任何想快速确认屏幕颜色的人。
-
-看不清图表里两条线的颜色？把鼠标移到线条中间，看看准星旁的中文色名。要告诉同事准确的颜色，点一下色值就能复制，例如 `#22A7F3`。
+拾色（Shise）是一款专为色盲、色弱及色觉障碍人群设计的 macOS 办公辅助工具。帮助用户辨认 Excel 表格、PPT、数据图表、文档及屏幕中的颜色，支持实时颜色识别、中文颜色名称、屏幕取色和放大镜。免费使用，注重隐私。
 
 [下载 Mac 公测版](https://github.com/cee47143-afk/Shise/releases) · [让 AI 帮你安装](#让-ai-帮你安装) · [反馈问题](https://github.com/cee47143-afk/Shise/issues) · [使用许可](LICENSE)
 
 Shise is a macOS menu bar color picker for people with color vision deficiency. It identifies on-screen colors in Chinese and lets you copy HEX, RGB and HSL values. Live preview is optional.
+
+## 为什么开发拾色？
+
+对于色觉障碍人群来说，辨认 Excel 表格中的标记颜色、区分数据图表中的不同曲线、确认同事提到的红色和绿色区域，都是工作中可能遇到的困难。
+
+有时候，只是想知道一个地方是什么颜色，却不得不反复询问身边的人。
+
+拾色希望让这件事情变得简单。
+
+把鼠标移动到需要辨认的位置，就能看到通俗易懂的中文颜色名称。要告诉同事准确的颜色，点一下色值就能复制，例如 `#22A7F3`。
+
+**希望每个人都能更加独立、从容地完成自己的工作。**
+
+## 选择取色方式
 
 | 你想做什么 | 选哪种方式 | 屏幕录制权限 |
 | --- | --- | --- |
